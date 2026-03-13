@@ -1,0 +1,26 @@
+{
+  "project_id": "comic_1773347832",
+  "title": "测试快速启动",
+  "genre": "fantasy",
+  "style": "anime",
+  "target_audience": "young_adult",
+  "episode_count": 1,
+  "episode_duration": 60.0,
+  "created_at": "2026-03-13T04:37:12.277126",
+  "status": "planning",
+  "thinking_insights": [
+    "检测到奇幻/仙侠类型，可能有常见套路",
+    "考虑当前AI生成技术趋势",
+    "需要明确内容的核心价值主张",
+    "设计情感旅程可以增加内容感染力",
+    "需要明确内容的独特卖点"
+  ],
+  "episodes": [
+    {
+      "episode_number": 1,
+      "script_file": "./assets\\projects\\comic_1773347832\\episode_1_script.json",
+      "status": "content_generated",
+      "updated_at": "2026-03-13T04:37:12.279435"
+    }
+  ]
+}

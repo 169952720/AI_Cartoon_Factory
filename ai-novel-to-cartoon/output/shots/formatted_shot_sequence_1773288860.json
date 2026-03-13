@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "formatted_at": "2026-03-12T12:14:20.275081",
+    "total_shots": 2,
+    "total_duration": 8,
+    "average_shot_duration": 4.0
+  },
+  "shots": [
+    {
+      "shot_id": "shot_001",
+      "scene_number": 1,
+      "scene_title": "",
+      "shot_number": 1,
+      "shot_type": "特写",
+      "camera_angle": "平视",
+      "camera_movement": "固定",
+      "composition": "中心构图",
+      "lighting": "自然光",
+      "color_tone": "自然色调",
+      "focus": "人物",
+      "action_description": "",
+      "visual_details": "",
+      "emotional_impact": "",
+      "duration_seconds": 5
+    },
+    {
+      "shot_id": "shot_002",
+      "scene_number": 1,
+      "scene_title": "",
+      "shot_number": 2,
+      "shot_type": "近景",
+      "camera_angle": "平视",
+      "camera_movement": "固定",
+      "composition": "中心构图",
+      "lighting": "自然光",
+      "color_tone": "自然色调",
+      "focus": "人物",
+      "action_description": "",
+      "visual_details": "",
+      "emotional_impact": "",
+      "duration_seconds": 3
+    }
+  ],
+  "production_summary": {
+    "total_shots": 2,
+    "shot_type_distribution": {
+      "特写": 1,
+      "近景": 1
+    },
+    "estimated_total_time": 8,
+    "complexity": "低"
+  }
+}

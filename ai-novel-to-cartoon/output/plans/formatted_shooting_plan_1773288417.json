@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "formatted_at": "2026-03-12T12:06:57.710631",
+    "plan_version": "1.0",
+    "generated_from": "AI漫剧生成系统"
+  },
+  "project_overview": {
+    "project_name": "AI漫剧项目",
+    "description": "",
+    "target_audience": "",
+    "genre": "",
+    "total_duration": "3分钟",
+    "quality_requirement": "标准",
+    "special_notes": ""
+  },
+  "schedule": {
+    "total_days": 0,
+    "daily_schedule": [],
+    "total_scenes": 0,
+    "estimated_total_hours": 0
+  },
+  "resources": {
+    "locations": [],
+    "equipment": [],
+    "personnel": [],
+    "budget": {
+      "total": 0,
+      "breakdown": {
+        "equipment": 0,
+        "personnel": 0,
+        "locations": 0,
+        "post_production": 0,
+        "other": 0
+      },
+      "currency": "CNY"
+    },
+    "total_resources": 0
+  },
+  "quality_control": [],
+  "risk_management": [],
+  "optimizations": []
+}

@@ -1,0 +1,50 @@
+{
+  "preset_id": "preset_hero_001",
+  "name": "经典勇者",
+  "category": "hero",
+  "template": {
+    "template_id": "hero_default",
+    "name": "勇者",
+    "gender": "male",
+    "age_group": "young_adult",
+    "appearance": {
+      "hair_color": "#3B3B3B",
+      "hair_style": "spiky",
+      "eye_color": "#4169E1",
+      "skin_tone": "#F5DEB3",
+      "height": 175,
+      "body_type": "athletic",
+      "clothing_style": "fantasy_hero",
+      "distinctive_features": [],
+      "avatar_path": null
+    },
+    "personality_traits": [
+      "brave",
+      "kind"
+    ],
+    "background_story": "一位勇敢的冒险者，为了正义而战。",
+    "voice": null,
+    "tags": [
+      "hero",
+      "brave",
+      "adventurer"
+    ],
+    "parent_template_id": null,
+    "version": 1,
+    "created_at": "2026-03-13T07:08:25.401158",
+    "updated_at": "2026-03-13T07:08:25.401164",
+    "is_public": false
+  },
+  "description": "标准的勇者角色模板，适合各种冒险故事。",
+  "popularity": 0,
+  "usage_count": 0,
+  "average_rating": 0.0,
+  "ratings": [],
+  "tags": [
+    "hero",
+    "classic",
+    "adventure"
+  ],
+  "is_active": true,
+  "created_at": "2026-03-13T07:08:25.401171"
+}

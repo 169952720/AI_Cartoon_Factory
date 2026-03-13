@@ -1,0 +1,283 @@
+{
+  "episode_number": 1,
+  "title": "第1集",
+  "theme": "adventure",
+  "total_duration": 180.0,
+  "thinking_insights": [],
+  "scenes": [
+    {
+      "scene_id": "scene_001",
+      "scene_number": 1,
+      "type": "intro",
+      "description": "故事开始，介绍主角和背景",
+      "duration": 36.0,
+      "start_time": 0.0,
+      "end_time": 36.0,
+      "characters_in_scene": [
+        "character_001",
+        "character_002"
+      ],
+      "visual_prompt": "故事开始，介绍主角和背景，包含角色：勇者, 魔法师",
+      "sound_effects": [
+        "ambient",
+        "wind"
+      ]
+    },
+    {
+      "scene_id": "scene_002",
+      "scene_number": 2,
+      "type": "conflict",
+      "description": "遇到第一个挑战或冲突",
+      "duration": 36.0,
+      "start_time": 36.0,
+      "end_time": 72.0,
+      "characters_in_scene": [
+        "character_001",
+        "character_002"
+      ],
+      "visual_prompt": "遇到第一个挑战或冲突，包含角色：勇者, 魔法师",
+      "sound_effects": [
+        "footsteps",
+        "tension"
+      ]
+    },
+    {
+      "scene_id": "scene_003",
+      "scene_number": 3,
+      "type": "development",
+      "description": "角色发展，学习新技能",
+      "duration": 36.0,
+      "start_time": 72.0,
+      "end_time": 108.0,
+      "characters_in_scene": [
+        "character_001",
+        "character_002"
+      ],
+      "visual_prompt": "角色发展，学习新技能，包含角色：勇者, 魔法师",
+      "sound_effects": [
+        "magic",
+        "discovery"
+      ]
+    },
+    {
+      "scene_id": "scene_004",
+      "scene_number": 4,
+      "type": "climax",
+      "description": "高潮战斗或关键转折",
+      "duration": 36.0,
+      "start_time": 108.0,
+      "end_time": 144.0,
+      "characters_in_scene": [
+        "character_001",
+        "character_002"
+      ],
+      "visual_prompt": "高潮战斗或关键转折，包含角色：勇者, 魔法师",
+      "sound_effects": [
+        "battle",
+        "explosion"
+      ]
+    },
+    {
+      "scene_id": "scene_005",
+      "scene_number": 5,
+      "type": "resolution",
+      "description": "解决问题，故事收尾",
+      "duration": 36.0,
+      "start_time": 144.0,
+      "end_time": 180.0,
+      "characters_in_scene": [
+        "character_001",
+        "character_002"
+      ],
+      "visual_prompt": "解决问题，故事收尾，包含角色：勇者, 魔法师",
+      "sound_effects": [
+        "peaceful",
+        "victory"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "character_id": "character_001",
+      "name": "勇者",
+      "age_group": "young",
+      "gender": "male",
+      "personality": "brave",
+      "style": "anime",
+      "voice_profile_id": null,
+      "appearance_prompt": "anime风格的勇者，勇敢坚定的眼神，挺拔的身姿"
+    },
+    {
+      "character_id": "character_002",
+      "name": "魔法师",
+      "age_group": "middle",
+      "gender": "female",
+      "personality": "wise",
+      "style": "anime",
+      "voice_profile_id": null,
+      "appearance_prompt": "anime风格的魔法师，睿智的眼神，温和的表情"
+    },
+    {
+      "character_id": "character_003",
+      "name": "精灵",
+      "age_group": "young",
+      "gender": "female",
+      "personality": "cheerful",
+      "style": "anime",
+      "voice_profile_id": null,
+      "appearance_prompt": "anime风格的精灵，明亮的笑容，活泼的气质"
+    }
+  ],
+  "dialogues": [
+    {
+      "dialogue_id": "dialogue_001",
+      "scene_id": "scene_001",
+      "character_id": "character_001",
+      "character_name": "勇者",
+      "text": "大家好，我是勇者。",
+      "start_time": 0.0,
+      "duration": 3.0,
+      "emotion": "neutral"
+    },
+    {
+      "dialogue_id": "dialogue_002",
+      "scene_id": "scene_001",
+      "character_id": "character_002",
+      "character_name": "魔法师",
+      "text": "这里是哪里？看起来很有趣。",
+      "start_time": 12.0,
+      "duration": 3.0,
+      "emotion": "happy"
+    },
+    {
+      "dialogue_id": "dialogue_003",
+      "scene_id": "scene_001",
+      "character_id": "character_003",
+      "character_name": "精灵",
+      "text": "这里是哪里？看起来很有趣。",
+      "start_time": 24.0,
+      "duration": 3.0,
+      "emotion": "excited"
+    },
+    {
+      "dialogue_id": "dialogue_004",
+      "scene_id": "scene_002",
+      "character_id": "character_001",
+      "character_name": "勇者",
+      "text": "别担心，我会保护你的。",
+      "start_time": 36.0,
+      "duration": 3.0,
+      "emotion": "serious"
+    },
+    {
+      "dialogue_id": "dialogue_005",
+      "scene_id": "scene_002",
+      "character_id": "character_002",
+      "character_name": "魔法师",
+      "text": "小心！有情况！",
+      "start_time": 48.0,
+      "duration": 3.0,
+      "emotion": "worried"
+    },
+    {
+      "dialogue_id": "dialogue_006",
+      "scene_id": "scene_002",
+      "character_id": "character_003",
+      "character_name": "精灵",
+      "text": "我们必须小心应对。",
+      "start_time": 60.0,
+      "duration": 3.0,
+      "emotion": "determined"
+    },
+    {
+      "dialogue_id": "dialogue_007",
+      "scene_id": "scene_003",
+      "character_id": "character_001",
+      "character_name": "勇者",
+      "text": "越来越有趣了！",
+      "start_time": 72.0,
+      "duration": 3.0,
+      "emotion": "curious"
+    },
+    {
+      "dialogue_id": "dialogue_008",
+      "scene_id": "scene_003",
+      "character_id": "character_002",
+      "character_name": "魔法师",
+      "text": "让我试试这个新技能。",
+      "start_time": 84.0,
+      "duration": 3.0,
+      "emotion": "happy"
+    },
+    {
+      "dialogue_id": "dialogue_009",
+      "scene_id": "scene_003",
+      "character_id": "character_003",
+      "character_name": "精灵",
+      "text": "让我试试这个新技能。",
+      "start_time": 96.0,
+      "duration": 3.0,
+      "emotion": "surprised"
+    },
+    {
+      "dialogue_id": "dialogue_010",
+      "scene_id": "scene_004",
+      "character_id": "character_001",
+      "character_name": "勇者",
+      "text": "胜利就在眼前！",
+      "start_time": 108.0,
+      "duration": 3.0,
+      "emotion": "angry"
+    },
+    {
+      "dialogue_id": "dialogue_011",
+      "scene_id": "scene_004",
+      "character_id": "character_002",
+      "character_name": "魔法师",
+      "text": "就是现在！全力以赴！",
+      "start_time": 120.0,
+      "duration": 3.0,
+      "emotion": "determined"
+    },
+    {
+      "dialogue_id": "dialogue_012",
+      "scene_id": "scene_004",
+      "character_id": "character_003",
+      "character_name": "精灵",
+      "text": "胜利就在眼前！",
+      "start_time": 132.0,
+      "duration": 3.0,
+      "emotion": "shouting"
+    },
+    {
+      "dialogue_id": "dialogue_013",
+      "scene_id": "scene_005",
+      "character_id": "character_001",
+      "character_name": "勇者",
+      "text": "终于结束了。",
+      "start_time": 144.0,
+      "duration": 3.0,
+      "emotion": "relieved"
+    },
+    {
+      "dialogue_id": "dialogue_014",
+      "scene_id": "scene_005",
+      "character_id": "character_002",
+      "character_name": "魔法师",
+      "text": "这真是一段难忘的经历。",
+      "start_time": 156.0,
+      "duration": 3.0,
+      "emotion": "happy"
+    },
+    {
+      "dialogue_id": "dialogue_015",
+      "scene_id": "scene_005",
+      "character_id": "character_003",
+      "character_name": "精灵",
+      "text": "终于结束了。",
+      "start_time": 168.0,
+      "duration": 3.0,
+      "emotion": "calm"
+    }
+  ]
+}

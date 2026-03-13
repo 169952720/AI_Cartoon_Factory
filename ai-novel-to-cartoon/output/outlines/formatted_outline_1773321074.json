@@ -1,0 +1,92 @@
+{
+  "metadata": {
+    "formatted_at": "2026-03-12T21:11:14.205982",
+    "version": "1.0",
+    "format": "standard_chapter_outline"
+  },
+  "chapter_info": {
+    "chapter_number": 1,
+    "chapter_title": "红岸基地",
+    "overview": "叶文洁在红岸基地接收到外星信号",
+    "duration_minutes": 3,
+    "scene_count": 10
+  },
+  "scenes": [
+    {
+      "scene_number": 1,
+      "scene_id": "scene_001",
+      "title": "场景 1: 红岸基地",
+      "purpose": "",
+      "location": "",
+      "time": "",
+      "characters": [],
+      "key_events": [],
+      "emotional_tone": "",
+      "duration_seconds": 15,
+      "visual_notes": ""
+    },
+    {
+      "scene_number": 2,
+      "scene_id": "scene_002",
+      "title": "场景 2: 信号接收",
+      "purpose": "",
+      "location": "",
+      "time": "",
+      "characters": [],
+      "key_events": [],
+      "emotional_tone": "",
+      "duration_seconds": 20,
+      "visual_notes": ""
+    }
+  ],
+  "dialogues": [
+    {
+      "dialogue_id": "dialogue_001",
+      "character": "叶文洁",
+      "dialogue": "",
+      "context": "",
+      "emotional_tone": "中性",
+      "importance": "低"
+    }
+  ],
+  "story_elements": {
+    "conflicts": [
+      "人类与三体的冲突"
+    ],
+    "cliffhanger": "叶文洁决定回复信号",
+    "key_moments": []
+  },
+  "production_guidelines": {
+    "visual_style": "默认风格",
+    "pacing": {
+      "overall_pace": "中等",
+      "average_scene_duration": "17.5秒",
+      "total_duration": "35秒",
+      "scene_count": 2
+    },
+    "emotional_arc": [
+      {
+        "scene_number": 1,
+        "scene_title": "场景 1: 红岸基地",
+        "emotional_tone": "中性",
+        "intensity": 1,
+        "duration": 15
+      },
+      {
+        "scene_number": 2,
+        "scene_title": "场景 2: 信号接收",
+        "emotional_tone": "中性",
+        "intensity": 1,
+        "duration": 20
+      }
+    ],
+    "character_development": [
+      {
+        "character": "叶文洁",
+        "appearances": 1,
+        "key_moments": [],
+        "development_arc": "待分析"
+      }
+    ]
+  }
+}

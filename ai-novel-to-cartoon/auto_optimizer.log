@@ -1,0 +1,9 @@
+2026-03-13 10:41:56,268 - __main__ - INFO - 初始化了 10 个优化任务
+2026-03-13 10:41:56,269 - __main__ - INFO - 自动化优化器初始化完成，项目根目录: D:\AI_Cartoon_Factory\ai-novel-to-cartoon
+2026-03-13 10:41:56,269 - __main__ - INFO - 系统信息: {'platform': 'Windows-11-10.0.22631-SP0', 'python_version': '3.14.3', 'cpu': '12th Gen Intel(R) Core(TM) i7-12700H', 'cpu_cores': 14, 'cpu_threads': 20, 'total_memory_gb': 31.71141815185547, 'available_memory_gb': 12.304580688476562, 'disk_free_gb': 104.97809219360352}
+2026-03-13 10:57:32,788 - __main__ - INFO - 初始化了 10 个优化任务
+2026-03-13 10:57:32,788 - __main__ - INFO - 自动化优化器初始化完成，项目根目录: D:\AI_Cartoon_Factory\ai-novel-to-cartoon
+2026-03-13 10:57:32,789 - __main__ - INFO - 系统信息: {'platform': 'Windows-11-10.0.22631-SP0', 'python_version': '3.14.3', 'cpu': '12th Gen Intel(R) Core(TM) i7-12700H', 'cpu_cores': 14, 'cpu_threads': 20, 'total_memory_gb': 31.71141815185547, 'available_memory_gb': 12.084026336669922, 'disk_free_gb': 104.85267639160156}
+2026-03-13 11:35:18,679 - __main__ - INFO - 初始化了 10 个优化任务
+2026-03-13 11:35:18,679 - __main__ - INFO - 自动化优化器初始化完成，项目根目录: D:\AI_Cartoon_Factory\ai-novel-to-cartoon
+2026-03-13 11:35:18,679 - __main__ - INFO - 系统信息: {'platform': 'Windows-11-10.0.22631-SP0', 'python_version': '3.14.3', 'cpu': '12th Gen Intel(R) Core(TM) i7-12700H', 'cpu_cores': 14, 'cpu_threads': 20, 'total_memory_gb': 31.71141815185547, 'available_memory_gb': 9.754196166992188, 'disk_free_gb': 104.84760665893555}

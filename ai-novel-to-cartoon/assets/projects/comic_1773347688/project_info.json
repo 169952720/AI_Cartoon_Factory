@@ -1,0 +1,38 @@
+{
+  "project_id": "comic_1773347688",
+  "title": "神秘森林冒险系列",
+  "genre": "fantasy",
+  "style": "anime",
+  "target_audience": "young_adult",
+  "episode_count": 3,
+  "episode_duration": 180.0,
+  "created_at": "2026-03-13T04:34:48.397521",
+  "status": "planning",
+  "thinking_insights": [
+    "检测到奇幻/仙侠类型，可能有常见套路",
+    "考虑当前AI生成技术趋势",
+    "需要明确内容的核心价值主张",
+    "设计情感旅程可以增加内容感染力",
+    "需要明确内容的独特卖点"
+  ],
+  "episodes": [
+    {
+      "episode_number": 1,
+      "script_file": "./assets\\projects\\comic_1773347688\\episode_1_script.json",
+      "status": "content_generated",
+      "updated_at": "2026-03-13T04:34:48.831037"
+    },
+    {
+      "episode_number": 2,
+      "script_file": "./assets\\projects\\comic_1773347688\\episode_2_script.json",
+      "status": "content_generated",
+      "updated_at": "2026-03-13T04:34:48.839098"
+    },
+    {
+      "episode_number": 3,
+      "script_file": "./assets\\projects\\comic_1773347688\\episode_3_script.json",
+      "status": "content_generated",
+      "updated_at": "2026-03-13T04:34:48.849075"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "project_id": "comic_1773346203",
+  "title": "测试漫剧项目",
+  "genre": "fantasy",
+  "style": "anime",
+  "target_audience": "young_adult",
+  "episode_count": 1,
+  "episode_duration": 180.0,
+  "created_at": "2026-03-13T04:10:03.312548",
+  "status": "planning",
+  "thinking_insights": [],
+  "episodes": [
+    {
+      "episode_number": 1,
+      "script_file": "./assets\\projects\\comic_1773346203\\episode_1_script.json",
+      "status": "content_generated",
+      "updated_at": "2026-03-13T04:10:03.318731"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+2026-03-13 04:48:57,378 - src.stability.error_recovery - INFO - 状态保存成功: test_state_123
+2026-03-13 04:48:57,379 - src.stability.error_recovery - INFO - 状态加载成功: test_state_123
+2026-03-13 04:48:57,379 - src.stability.error_recovery - WARNING - 尝试 1/3 失败: 模拟失败 (尝试 1)
+2026-03-13 04:48:57,880 - src.stability.error_recovery - WARNING - 尝试 2/3 失败: 模拟失败 (尝试 2)
+2026-03-13 04:48:58,884 - src.stability.error_recovery - ERROR - 安全执行失败: 这个函数会抛出异常
+Traceback (most recent call last):
+  File "D:\AI_Cartoon_Factory\ai-novel-to-cartoon\src\stability\error_recovery.py", line 216, in safe_execute
+    return func(*args, **kwargs)
+  File "D:\AI_Cartoon_Factory\ai-novel-to-cartoon\test_stability.py", line 71, in risky_function
+    raise Exception("这个函数会抛出异常")
+Exception: 这个函数会抛出异常
+
+2026-03-13 04:48:58,922 - src.stability.error_recovery - INFO - 状态删除成功: test_state_123
+2026-03-13 04:49:23,735 - src.stability.error_recovery - INFO - 状态保存成功: test_state_123
+2026-03-13 04:49:23,735 - src.stability.error_recovery - INFO - 状态加载成功: test_state_123
+2026-03-13 04:49:23,736 - src.stability.error_recovery - WARNING - 尝试 1/3 失败: 模拟失败 (尝试 1)
+2026-03-13 04:49:24,237 - src.stability.error_recovery - WARNING - 尝试 2/3 失败: 模拟失败 (尝试 2)
+2026-03-13 04:49:25,240 - src.stability.error_recovery - ERROR - 安全执行失败: 这个函数会抛出异常
+Traceback (most recent call last):
+  File "D:\AI_Cartoon_Factory\ai-novel-to-cartoon\src\stability\error_recovery.py", line 216, in safe_execute
+    return func(*args, **kwargs)
+  File "D:\AI_Cartoon_Factory\ai-novel-to-cartoon\test_stability.py", line 71, in risky_function
+    raise Exception("这个函数会抛出异常")
+Exception: 这个函数会抛出异常
+
+2026-03-13 04:49:25,280 - src.stability.error_recovery - INFO - 状态删除成功: test_state_123
+2026-03-13 04:49:43,954 - src.stability.error_recovery - INFO - 状态保存成功: test_state_123
+2026-03-13 04:49:43,955 - src.stability.error_recovery - INFO - 状态加载成功: test_state_123
+2026-03-13 04:49:43,955 - src.stability.error_recovery - WARNING - 尝试 1/3 失败: 模拟失败 (尝试 1)
+2026-03-13 04:49:44,456 - src.stability.error_recovery - WARNING - 尝试 2/3 失败: 模拟失败 (尝试 2)
+2026-03-13 04:49:45,459 - src.stability.error_recovery - ERROR - 安全执行失败: 这个函数会抛出异常
+Traceback (most recent call last):
+  File "D:\AI_Cartoon_Factory\ai-novel-to-cartoon\src\stability\error_recovery.py", line 216, in safe_execute
+    return func(*args, **kwargs)
+  File "D:\AI_Cartoon_Factory\ai-novel-to-cartoon\test_stability.py", line 71, in risky_function
+    raise Exception("这个函数会抛出异常")
+Exception: 这个函数会抛出异常
+
+2026-03-13 04:49:45,498 - src.stability.error_recovery - INFO - 状态删除成功: test_state_123
+2026-03-13 04:50:06,124 - src.stability.error_recovery - INFO - 状态保存成功: test_state_123
+2026-03-13 04:50:06,124 - src.stability.error_recovery - INFO - 状态加载成功: test_state_123
+2026-03-13 04:50:06,124 - src.stability.error_recovery - WARNING - 尝试 1/3 失败: 模拟失败 (尝试 1)
+2026-03-13 04:50:06,625 - src.stability.error_recovery - WARNING - 尝试 2/3 失败: 模拟失败 (尝试 2)
+2026-03-13 04:50:07,629 - src.stability.error_recovery - ERROR - 安全执行失败: 这个函数会抛出异常
+Traceback (most recent call last):
+  File "D:\AI_Cartoon_Factory\ai-novel-to-cartoon\src\stability\error_recovery.py", line 216, in safe_execute
+    return func(*args, **kwargs)
+  File "D:\AI_Cartoon_Factory\ai-novel-to-cartoon\test_stability.py", line 71, in risky_function
+    raise Exception("这个函数会抛出异常")
+Exception: 这个函数会抛出异常
+
+2026-03-13 04:50:07,662 - src.stability.error_recovery - INFO - 状态删除成功: test_state_123
+2026-03-13 10:48:06,172 - src.stability.error_recovery - INFO - 状态保存成功: test_state_123
+2026-03-13 10:48:06,173 - src.stability.error_recovery - INFO - 状态加载成功: test_state_123
+2026-03-13 10:48:06,173 - src.stability.error_recovery - WARNING - 尝试 1/3 失败: 模拟失败 (尝试 1)
+2026-03-13 10:48:06,673 - src.stability.error_recovery - WARNING - 尝试 2/3 失败: 模拟失败 (尝试 2)
+2026-03-13 10:48:07,696 - src.stability.error_recovery - ERROR - 安全执行失败: 这个函数会抛出异常
+Traceback (most recent call last):
+  File "D:\AI_Cartoon_Factory\ai-novel-to-cartoon\backups\20260313_104152\src\stability\error_recovery.py", line 216, in safe_execute
+    return func(*args, **kwargs)
+  File "D:\AI_Cartoon_Factory\ai-novel-to-cartoon\backups\20260313_104152\test_stability.py", line 71, in risky_function
+    raise Exception("这个函数会抛出异常")
+Exception: 这个函数会抛出异常
+
+2026-03-13 10:48:07,697 - src.stability.error_recovery - INFO - 状态删除成功: test_state_123

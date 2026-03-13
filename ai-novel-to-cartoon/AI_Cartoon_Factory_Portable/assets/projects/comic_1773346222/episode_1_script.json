@@ -1,0 +1,190 @@
+{
+  "episode_number": 1,
+  "title": "第1集",
+  "theme": "adventure",
+  "total_duration": 180.0,
+  "thinking_insights": [],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "title": "场景 1",
+      "description": "adventure相关的场景描述 - 场景1",
+      "characters": [
+        "character_001",
+        "character_002"
+      ],
+      "duration": 30.0,
+      "background": "adventure风格背景",
+      "camera_angle": "medium"
+    },
+    {
+      "scene_number": 2,
+      "title": "场景 2",
+      "description": "adventure相关的场景描述 - 场景2",
+      "characters": [
+        "character_001",
+        "character_002"
+      ],
+      "duration": 30.0,
+      "background": "adventure风格背景",
+      "camera_angle": "medium"
+    },
+    {
+      "scene_number": 3,
+      "title": "场景 3",
+      "description": "adventure相关的场景描述 - 场景3",
+      "characters": [
+        "character_001",
+        "character_002"
+      ],
+      "duration": 30.0,
+      "background": "adventure风格背景",
+      "camera_angle": "medium"
+    },
+    {
+      "scene_number": 4,
+      "title": "场景 4",
+      "description": "adventure相关的场景描述 - 场景4",
+      "characters": [
+        "character_001",
+        "character_002"
+      ],
+      "duration": 30.0,
+      "background": "adventure风格背景",
+      "camera_angle": "medium"
+    },
+    {
+      "scene_number": 5,
+      "title": "场景 5",
+      "description": "adventure相关的场景描述 - 场景5",
+      "characters": [
+        "character_001",
+        "character_002"
+      ],
+      "duration": 30.0,
+      "background": "adventure风格背景",
+      "camera_angle": "medium"
+    }
+  ],
+  "characters": [
+    {
+      "character_id": "character_001",
+      "name": "勇者",
+      "age_group": "young",
+      "gender": "male",
+      "personality": "brave",
+      "style": "anime",
+      "description": "勇者的角色描述"
+    },
+    {
+      "character_id": "character_002",
+      "name": "魔法师",
+      "age_group": "middle",
+      "gender": "female",
+      "personality": "wise",
+      "style": "anime",
+      "description": "魔法师的角色描述"
+    },
+    {
+      "character_id": "character_003",
+      "name": "精灵",
+      "age_group": "young",
+      "gender": "female",
+      "personality": "cheerful",
+      "style": "anime",
+      "description": "精灵的角色描述"
+    }
+  ],
+  "dialogues": [
+    {
+      "dialogue_id": "dialogue_0001",
+      "scene_number": 1,
+      "character_id": "character_001",
+      "character_name": "勇者",
+      "text": "勇者在场景1中的对话内容",
+      "emotion": "neutral",
+      "duration": 3.0
+    },
+    {
+      "dialogue_id": "dialogue_0002",
+      "scene_number": 1,
+      "character_id": "character_002",
+      "character_name": "魔法师",
+      "text": "魔法师在场景1中的对话内容",
+      "emotion": "neutral",
+      "duration": 3.0
+    },
+    {
+      "dialogue_id": "dialogue_0003",
+      "scene_number": 2,
+      "character_id": "character_001",
+      "character_name": "勇者",
+      "text": "勇者在场景2中的对话内容",
+      "emotion": "neutral",
+      "duration": 3.0
+    },
+    {
+      "dialogue_id": "dialogue_0004",
+      "scene_number": 2,
+      "character_id": "character_002",
+      "character_name": "魔法师",
+      "text": "魔法师在场景2中的对话内容",
+      "emotion": "neutral",
+      "duration": 3.0
+    },
+    {
+      "dialogue_id": "dialogue_0005",
+      "scene_number": 3,
+      "character_id": "character_001",
+      "character_name": "勇者",
+      "text": "勇者在场景3中的对话内容",
+      "emotion": "neutral",
+      "duration": 3.0
+    },
+    {
+      "dialogue_id": "dialogue_0006",
+      "scene_number": 3,
+      "character_id": "character_002",
+      "character_name": "魔法师",
+      "text": "魔法师在场景3中的对话内容",
+      "emotion": "neutral",
+      "duration": 3.0
+    },
+    {
+      "dialogue_id": "dialogue_0007",
+      "scene_number": 4,
+      "character_id": "character_001",
+      "character_name": "勇者",
+      "text": "勇者在场景4中的对话内容",
+      "emotion": "neutral",
+      "duration": 3.0
+    },
+    {
+      "dialogue_id": "dialogue_0008",
+      "scene_number": 4,
+      "character_id": "character_002",
+      "character_name": "魔法师",
+      "text": "魔法师在场景4中的对话内容",
+      "emotion": "neutral",
+      "duration": 3.0
+    },
+    {
+      "dialogue_id": "dialogue_0009",
+      "scene_number": 5,
+      "character_id": "character_001",
+      "character_name": "勇者",
+      "text": "勇者在场景5中的对话内容",
+      "emotion": "neutral",
+      "duration": 3.0
+    },
+    {
+      "dialogue_id": "dialogue_0010",
+      "scene_number": 5,
+      "character_id": "character_002",
+      "character_name": "魔法师",
+      "text": "魔法师在场景5中的对话内容",
+      "emotion": "neutral",
+      "duration": 3.0
+    }
+  ]
+}

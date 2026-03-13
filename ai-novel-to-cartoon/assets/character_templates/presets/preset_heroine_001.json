@@ -1,0 +1,50 @@
+{
+  "preset_id": "preset_heroine_001",
+  "name": "优雅女主",
+  "category": "heroine",
+  "template": {
+    "template_id": "heroine_default",
+    "name": "女主角",
+    "gender": "female",
+    "age_group": "young_adult",
+    "appearance": {
+      "hair_color": "#8B4513",
+      "hair_style": "long_wavy",
+      "eye_color": "#228B22",
+      "skin_tone": "#FFDAB9",
+      "height": 165,
+      "body_type": "slender",
+      "clothing_style": "elegant",
+      "distinctive_features": [],
+      "avatar_path": null
+    },
+    "personality_traits": [
+      "smart",
+      "calm"
+    ],
+    "background_story": "一位聪明冷静的女性，是团队的智囊。",
+    "voice": null,
+    "tags": [
+      "heroine",
+      "smart",
+      "calm"
+    ],
+    "parent_template_id": null,
+    "version": 1,
+    "created_at": "2026-03-13T07:08:25.402053",
+    "updated_at": "2026-03-13T07:08:25.402058",
+    "is_public": false
+  },
+  "description": "优雅智慧的女主角模板。",
+  "popularity": 0,
+  "usage_count": 0,
+  "average_rating": 0.0,
+  "ratings": [],
+  "tags": [
+    "heroine",
+    "elegant",
+    "intelligent"
+  ],
+  "is_active": true,
+  "created_at": "2026-03-13T07:08:25.402064"
+}

@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "formatted_at": "2026-03-12T12:04:30.495770",
+    "version": "1.0",
+    "format": "standard_chapter_outline"
+  },
+  "chapter_info": {
+    "chapter_number": 1,
+    "chapter_title": "红岸基地",
+    "overview": "叶文洁在红岸基地接收到外星信号",
+    "duration_minutes": 3,
+    "scene_count": 10
+  },
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "title": "场景 1: 红岸基地",
+      "description": "叶文洁站在雷达控制台前",
+      "duration_seconds": 15,
+      "emotional_intensity": 7,
+      "key_elements": []
+    },
+    {
+      "scene_id": "scene_2",
+      "title": "场景 2: 信号接收",
+      "description": "叶文洁接收到来自三体的信号",
+      "duration_seconds": 20,
+      "emotional_intensity": 9,
+      "key_elements": []
+    }
+  ],
+  "dialogues": [
+    {
+      "character": "叶文洁",
+      "content": "终于接收到了来自宇宙的信号",
+      "emotion": "激动",
+      "duration_seconds": 3
+    }
+  ],
+  "story_elements": {
+    "conflicts": [
+      "人类与三体的冲突"
+    ],
+    "cliffhanger": "叶文洁决定回复信号",
+    "key_moments": [
+      "场景 1: 红岸基地",
+      "场景 2: 信号接收"
+    ]
+  },
+  "production_guidelines": {
+    "visual_style": "默认风格",
+    "pacing": "中等",
+    "emotional_arc": [
+      7,
+      9
+    ],
+    "character_development": []
+  }
+}

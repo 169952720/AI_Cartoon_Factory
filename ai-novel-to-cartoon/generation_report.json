@@ -1,0 +1,21 @@
+{
+  "episode_number": 1,
+  "visual_results": {
+    "scenes_generated": 0,
+    "animations_generated": 0,
+    "generated_files": [],
+    "message": "场景生成器或视频动画器未初始化，跳过视觉内容生成"
+  },
+  "audio_results": {
+    "dialogues_generated": 0,
+    "sound_effects_generated": 0,
+    "generated_files": [],
+    "message": "音频模块未完全初始化，跳过音频内容生成"
+  },
+  "generated_files": [
+    ""
+  ],
+  "video_result": {
+    "success": false
+  }
+}

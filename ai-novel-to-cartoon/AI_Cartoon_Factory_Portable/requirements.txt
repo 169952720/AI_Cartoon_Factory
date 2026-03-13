@@ -1,0 +1,33 @@
+# ==== 基础依赖 ====
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+lxml>=4.9.0
+Pillow>=9.0.0
+python-dotenv>=1.0.0
+numpy>=1.24.0
+
+# ==== 火山引擎SDK ====
+volcengine>=1.0.0
+volcengine-python-sdk>=1.0.0
+
+# ==== 音频处理 ====
+pydub>=0.25.0
+
+# ==== 视频处理 ====
+opencv-python>=4.7.0
+moviepy>=1.0.0
+
+# ==== Web界面 ====
+gradio>=3.0.0
+streamlit>=1.0.0
+
+# ==== 工具库 ====
+tqdm>=4.65.0
+colorama>=0.4.0
+python-magic>=0.4.27
+python-magic-bin>=0.4.14
+
+# ==== 开发工具 ====
+pytest>=7.0.0
+black>=22.0.0
+flake8>=5.0.0

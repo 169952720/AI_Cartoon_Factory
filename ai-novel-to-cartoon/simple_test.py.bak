@@ -1,0 +1,57 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+简单测试脚本
+"""
+
+import sys
+import os
+sys.path.insert(0, 'src')
+
+from remix_optimizer.copyright_checker import CopyrightChecker
+
+def main():
+    print("简单测试")
+    print("=" * 40)
+    
+    checker = CopyrightChecker()
+    
+    # 测试1: 角色姓名相似度
+    print("\n1. 测试角色姓名相似度...")
+    test_char = {'name': '漩涡明人', 'appearance': '', 'background': '', 'abilities': ''}
+    result = checker.check_copyright_risk(test_char, content_type='character', check_level='standard')
+    print(f"   发现 {result['total_risks']} 个风险")
+    for risk in result['detailed_risks']:
+        print(f"   - {risk['risk_level']}: {risk['risk_description']}")
+    
+    # 测试2: 角色外貌特征
+    print("\n2. 测试角色外貌特征...")
+    test_char2 = {'name': '测试', 'appearance': '写轮眼', 'background': '', 'abilities': ''}
+    result2 = checker.check_copyright_risk(test_char2, content_type='character', check_level='standard')
+    print(f"   发现 {result2['total_risks']} 个风险")
+    for risk in result2['detailed_risks']:
+        print(f"   - {risk['risk_level']}: {risk['risk_description']}")
+    
+    # 测试3: 角色背景
+    print("\n3. 测试角色背景...")
+    test_char3 = {'name': '测试', 'appearance': '', 'background': '孤儿', 'abilities': ''}
+    result3 = checker.check_copyright_risk(test_char3, content_type='character', check_level='standard')
+    print(f"   发现 {result3['total_risks']} 个风险")
+    for risk in result3['detailed_risks']:
+        print(f"   - {risk['risk_level']}: {risk['risk_description']}")
+    
+    # 测试4: 角色能力
+    print("\n4. 测试角色能力...")
+    test_char4 = {'name': '测试', 'appearance': '', 'background': '', 'abilities': '查克拉'}
+    result4 = checker.check_copyright_risk(test_char4, content_type='character', check_level='standard')
+    print(f"   发现 {result4['total_risks']} 个风险")
+    for risk in result4['detailed_risks']:
+        print(f"   - {risk['risk_level']}: {risk['risk_description']}")
+    
+    print("\n" + "=" * 40)
+    print("测试完成！")
+    
+    checker.close()
+
+if __name__ == "__main__":
+    main()

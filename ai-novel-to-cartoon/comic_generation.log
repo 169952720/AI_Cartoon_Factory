@@ -1,0 +1,42 @@
+2026-03-13 04:29:08,620 - src.remix_optimizer.copyright_checker - WARNING - transformers库未安装，将使用简化版相似度检测
+2026-03-13 04:29:08,624 - src.ai_comic_director - INFO - 初始化AI漫剧导演系统...
+2026-03-13 04:29:08,625 - src.remix_optimizer.thinking_engine - INFO - 初始化AI思考引擎
+2026-03-13 04:29:08,625 - src.remix_optimizer.copyright_checker - INFO - 初始化版权检测器
+2026-03-13 04:29:08,626 - src.remix_optimizer.copyright_checker - INFO - 数据库初始化完成
+2026-03-13 04:29:08,627 - src.remix_optimizer.copyright_checker - INFO - 使用传统相似度计算方法
+2026-03-13 04:29:08,627 - src.remix_optimizer.copyright_checker - INFO - 版权检测器初始化完成，加载了2个作品
+2026-03-13 04:29:08,628 - src.remix_optimizer.thinking_engine - INFO - AI思考引擎初始化完成
+2026-03-13 04:29:08,628 - src.ai_comic_director - WARNING - 某些模块初始化失败: SceneGenerator.__init__() missing 1 required positional argument: 'jimeng_client'
+2026-03-13 04:29:08,628 - src.ai_comic_director - INFO - AI漫剧导演系统初始化完成！
+2026-03-13 04:29:08,628 - src.ai_comic_director - INFO - 创建漫剧项目: 神秘森林的冒险
+2026-03-13 04:29:08,628 - src.remix_optimizer.thinking_engine - INFO - 开始思考过程，查询类型: content_generation
+2026-03-13 04:29:08,629 - src.remix_optimizer.thinking_engine - ERROR - 思考过程异常: 'str' object has no attribute 'get'
+2026-03-13 04:29:08,629 - src.ai_comic_director - INFO - 项目创建完成: comic_1773347348
+2026-03-13 04:29:08,629 - src.ai_comic_director - INFO - 为第1集生成剧本
+2026-03-13 04:29:08,629 - src.remix_optimizer.thinking_engine - INFO - 开始思考过程，查询类型: content_generation
+2026-03-13 04:29:08,630 - src.remix_optimizer.thinking_engine - ERROR - 思考过程异常: 'str' object has no attribute 'get'
+2026-03-13 04:29:08,659 - src.remix_optimizer.copyright_checker - INFO - 数据库连接已关闭
+2026-03-13 04:31:14,423 - src.remix_optimizer.copyright_checker - WARNING - transformers库未安装，将使用简化版相似度检测
+2026-03-13 04:31:46,701 - src.remix_optimizer.copyright_checker - WARNING - transformers库未安装，将使用简化版相似度检测
+2026-03-13 04:31:46,723 - src.ai_comic_director - INFO - 初始化AI漫剧导演系统...
+2026-03-13 04:31:46,723 - src.remix_optimizer.thinking_engine - INFO - 初始化AI思考引擎
+2026-03-13 04:31:46,723 - src.remix_optimizer.copyright_checker - INFO - 初始化版权检测器
+2026-03-13 04:31:46,724 - src.remix_optimizer.copyright_checker - INFO - 数据库初始化完成
+2026-03-13 04:31:46,724 - src.remix_optimizer.copyright_checker - INFO - 使用传统相似度计算方法
+2026-03-13 04:31:46,724 - src.remix_optimizer.copyright_checker - INFO - 版权检测器初始化完成，加载了2个作品
+2026-03-13 04:31:46,724 - src.remix_optimizer.thinking_engine - INFO - AI思考引擎初始化完成
+2026-03-13 04:31:46,724 - src.ai_comic_director - WARNING - 某些模块初始化失败: SceneGenerator.__init__() missing 1 required positional argument: 'jimeng_client'
+2026-03-13 04:31:46,725 - src.ai_comic_director - INFO - AI漫剧导演系统初始化完成！
+2026-03-13 04:31:46,725 - src.ai_comic_director - INFO - 创建漫剧项目: 神秘森林的冒险
+2026-03-13 04:31:46,725 - src.remix_optimizer.thinking_engine - INFO - 开始思考过程，查询类型: content_generation
+2026-03-13 04:31:46,725 - src.remix_optimizer.thinking_engine - ERROR - 思考过程异常: 'str' object has no attribute 'get'
+2026-03-13 04:31:46,725 - src.ai_comic_director - INFO - 项目创建完成: comic_1773347506
+2026-03-13 04:31:46,726 - src.ai_comic_director - INFO - 为第1集生成剧本
+2026-03-13 04:31:46,726 - src.remix_optimizer.thinking_engine - INFO - 开始思考过程，查询类型: content_generation
+2026-03-13 04:31:46,726 - src.remix_optimizer.thinking_engine - ERROR - 思考过程异常: 'str' object has no attribute 'get'
+2026-03-13 04:31:46,727 - src.ai_comic_director - INFO - 剧本生成完成: ./assets\projects\comic_1773347506\episode_1_script.json
+2026-03-13 04:31:46,727 - src.ai_comic_director - INFO - 生成第1集内容
+2026-03-13 04:31:46,727 - src.ai_comic_director - INFO - 开始生成视觉内容...
+2026-03-13 04:31:46,728 - src.ai_comic_director - INFO - 开始生成音频内容...
+2026-03-13 04:31:46,728 - src.ai_comic_director - INFO - 合成最终视频...
+2026-03-13 04:31:46,746 - src.remix_optimizer.copyright_checker - INFO - 数据库连接已关闭

@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "formatted_at": "2026-03-12T21:05:29.086842",
+    "plan_version": "1.0",
+    "generated_from": "AI漫剧生成系统"
+  },
+  "project_overview": {
+    "total_shots": 10,
+    "estimated_duration": "3分钟",
+    "complexity_level": 3,
+    "resource_requirements": "专业摄像机、灯光设备"
+  },
+  "schedule": [
+    {
+      "batch_id": 1,
+      "name": "第一天拍摄",
+      "shots": [
+        "shot_1",
+        "shot_2"
+      ],
+      "estimated_time": "8小时",
+      "priority": "高",
+      "resources_needed": [
+        "摄像机",
+        "灯光"
+      ],
+      "dependencies": [],
+      "notes": "重点拍摄红岸基地场景"
+    }
+  ],
+  "resources": {
+    "ai_compute_hours": "未知",
+    "storage_required": "未知",
+    "api_calls_estimate": 0,
+    "cost_estimate": "未知"
+  },
+  "quality_control": [],
+  "risk_management": [],
+  "optimizations": []
+}

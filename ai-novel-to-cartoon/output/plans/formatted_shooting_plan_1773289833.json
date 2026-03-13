@@ -1,0 +1,77 @@
+{
+  "metadata": {
+    "formatted_at": "2026-03-12T12:30:33.706581",
+    "plan_version": "1.0",
+    "generated_from": "AI漫剧生成系统"
+  },
+  "project_overview": {
+    "total_shots": 10,
+    "estimated_duration": "3分钟",
+    "complexity_level": 3,
+    "resource_requirements": "专业摄像机、灯光设备"
+  },
+  "schedule": [
+    {
+      "batch_id": 1,
+      "name": "第一天拍摄",
+      "shots": [
+        "shot_1",
+        "shot_2"
+      ],
+      "estimated_time": "8小时",
+      "priority": "高",
+      "resources_needed": [
+        "摄像机",
+        "灯光"
+      ],
+      "dependencies": [],
+      "notes": "重点拍摄红岸基地场景"
+    }
+  ],
+  "resources": {
+    "locations": [
+      {
+        "name": "红岸基地",
+        "address": "中国某基地",
+        "type": "室内",
+        "availability": "全天",
+        "notes": ""
+      }
+    ],
+    "equipment": [
+      {
+        "name": "摄像机",
+        "type": "专业",
+        "quantity": 2,
+        "status": "可用",
+        "notes": ""
+      }
+    ],
+    "personnel": [
+      {
+        "name": "导演",
+        "role": "导演",
+        "responsibilities": [
+          "指导拍摄"
+        ],
+        "availability": "全天",
+        "contact": ""
+      }
+    ],
+    "budget": {
+      "total": 50000,
+      "breakdown": {
+        "equipment": 10000,
+        "personnel": 20000,
+        "locations": 5000,
+        "post_production": 10000,
+        "other": 5000
+      },
+      "currency": "CNY"
+    },
+    "total_resources": 3
+  },
+  "quality_control": [],
+  "risk_management": [],
+  "optimizations": []
+}

@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "formatted_at": "2026-03-12T12:06:48.517004",
+    "total_shots": 2,
+    "total_duration": 8,
+    "average_shot_duration": 4.0
+  },
+  "shots": [
+    {
+      "shot_id": "shot_1",
+      "shot_number": 1,
+      "description": "叶文洁站在雷达控制台前",
+      "shot_type": "特写",
+      "angle": "平视",
+      "movement": "固定",
+      "duration_seconds": 5,
+      "camera_notes": "",
+      "lighting": "标准",
+      "audio": "",
+      "transitions": "切"
+    },
+    {
+      "shot_id": "shot_2",
+      "shot_number": 2,
+      "description": "雷达屏幕上的信号",
+      "shot_type": "近景",
+      "angle": "俯视",
+      "movement": "推",
+      "duration_seconds": 3,
+      "camera_notes": "",
+      "lighting": "标准",
+      "audio": "",
+      "transitions": "切"
+    }
+  ],
+  "production_summary": {
+    "total_shots": 2,
+    "shot_type_distribution": {
+      "特写": 1,
+      "近景": 1
+    },
+    "estimated_total_time": 8,
+    "complexity": "中"
+  }
+}
